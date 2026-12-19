@@ -22,9 +22,15 @@ I build AI agents and developer tools, mostly in TypeScript and Rust. Shipping s
 - **[rust-panic-analyzer](https://github.com/YassinEldeeb/rust-panic-analyzer)**: finds code that can panic in a Rust crate or workspace.
 - **[claude-skills](https://github.com/YassinEldeeb/claude-skills)**: skills and hooks for shipping with Claude Code.
 
-### Writing and talks
+### Writing
 
-- [Why Engineering Timelines Collapse the Moment You Question Them](https://yassineldeeb.net/writing/engineering-timelines/)
+- [You Don't Have to Follow Life's Tutorial](https://yassineldeeb.net/writing/you-dont-have-to-follow-lifes-tutorial/): on skipping the 18-year tutorial and owning your time.
+- [Why Engineering Timelines Collapse the Moment You Question Them](https://yassineldeeb.net/writing/engineering-timelines/): five weeks became five days.
+- [I Bought GitHub Stars for €28](https://yassineldeeb.net/writing/i-bought-github-stars/): an experiment in how easy it is to fake open-source popularity.
 - [One Line of Rust Made My Thread Pool 4x Faster](https://yassineldeeb.net/writing/rust-mutex-thread-pool/)
+- [All writing](https://yassineldeeb.net/writing/)
+
+### Talks
+
 - GraphQLConf 2024: [Cross-platform GraphQL with React Native](https://www.youtube.com/watch?v=b-tMCkrcivg)
 - GraphQLConf 2023: [Full-stack GraphQL in Rust](https://www.youtube.com/watch?v=Zq31RkovhKI)
